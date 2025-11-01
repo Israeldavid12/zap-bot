@@ -1,0 +1,5 @@
+.vercel
+/node_modules
+.env
+.wwebjs_auth/
+package-lock.json
